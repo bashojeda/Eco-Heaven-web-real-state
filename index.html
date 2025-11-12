@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EcoHeaven — Vive el momento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      margin:0;
+      font-family:"Inter",sans-serif;
+      background:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat fixed;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      height:100vh;
+      position:relative;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,0.4);
+      z-index:0;
+    }
+    .frame{
+      width:95%;
+      max-width:1400px;
+      height:85vh;
+      border:12px solid #1a1a1a;
+      border-radius:48px;
+      overflow:hidden;
+      position:relative;
+      background:transparent;
+      z-index:1;
+    }
+    header{
+      position:absolute;
+      top:20px;left:40px;right:40px;
+      display:flex;justify-content:space-between;align-items:center;
+      z-index:10;
+    }
+    nav a{
+      color:#000;text-decoration:none;margin:0 10px;font-weight:600;
+      background:rgba(255,255,255,0.8);padding:8px 14px;border-radius:10px;
+    }
+    nav a.active{border-bottom:2px solid #000;}
+    button{
+      background:transparent;border:2px solid #000;border-radius:20px;padding:8px 16px;font-weight:600;
+    }
+    .hero{
+      width:100%;height:100%;
+      position:relative;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:60px 80px;
+      border-radius:36px;
+      overflow:hidden;
+    }
+    .hero::after{
+      content:"";position:absolute;inset:0;background:transparent;
+    }
+    .text{position:relative;z-index:1;}
+    h1{font-size:100px;line-height:0.9;margin:0;}
+    h1 span{
+      background:url('https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=800&q=80') repeat;
+      background-size:400% 400%;
+      -webkit-background-clip:text;
+      color:transparent;
+      animation:move 10s linear infinite;
+    }
+    @keyframes move{
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+    .cta{
+      display:inline-block;
+      background:#fff;
+      color:#000;
+      padding:14px 24px;
+      border-radius:30px;
+      font-weight:700;
+      margin-top:20px;
+      text-decoration:none;
+    }
+    .cards{
+      position:relative;
+      z-index:2;
+      display:flex;flex-direction:column;gap:14px;
+      margin-right:120px;
+    }
+    .card{
+      background:rgba(255,255,255,0.85);
+      color:#000;
+      border-radius:16px;
+      padding:14px 18px;
+      width:300px;
+      display:flex;align-items:center;gap:12px;
+    }
+    .card img{
+      width:60px;height:60px;object-fit:cover;border-radius:10px;
+    }
+    .card.dark{background:#111;color:#fff;}
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <div><strong>EcoHeaven</strong></div>
+      <nav>
+        <a href="#" class="active">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+      </nav>
+      <button>Iniciar sesión</button>
+    </header>
+
+    <div class="hero">
+      <div class="text">
+        <h1>Vive<br><span>el momento</span></h1>
+        <a href="#" class="cta">Empezar tu proyecto →</a>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=300&q=60" alt="">
+          <div>
+            <b>Explora nuestros servicios</b><br>
+            Arquitectura y diseño
+          </div>
+        </div>
+
+        <div class="card dark">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=300&q=60" alt="">
+          <div>
+            <b>Conoce a nuestros expertos</b><br>
+            Profesionales en diseño sostenible
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=300&q=80" alt="">
+          <div>
+            <b>Nuestros proyectos</b><br>
+            Casas modernas y eficientes
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
